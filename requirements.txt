@@ -1,0 +1,10 @@
+pandas
+streamlit
+matplotlib
+seaborn
+numpy
+plotly
+scipy
+python-pptx
+Pillow
+img2pdf

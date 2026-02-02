@@ -1,0 +1,6 @@
+/venv
+push_tmp/
+
+# Ignore big datasets
+DATA/*.csv
+
